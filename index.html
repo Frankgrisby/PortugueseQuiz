@@ -1,0 +1,47 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portuguese Quiz — pt-PT</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main class="container" role="main">
+        <header>
+            <h1>European Portuguese Quiz (pt-PT)</h1>
+            <p class="subtitle">Select the correct English meaning. No repeats until all questions are used.</p>
+        </header>
+
+        <section class="card" id="quizCard" aria-live="polite">
+            <div class="meta">
+                <div id="progress">Question 0 of 0</div>
+                <div id="score">Score: 0/0</div>
+            </div>
+
+            <h2 id="prompt" class="prompt">Loading…</h2>
+
+            <div id="choices" class="choices" role="list">
+                <button class="choice" id="c0" data-index="0"></button>
+                <button class="choice" id="c1" data-index="1"></button>
+                <button class="choice" id="c2" data-index="2"></button>
+                <button class="choice" id="c3" data-index="3"></button>
+            </div>
+
+            <div class="controls">
+                <button id="checkBtn" class="primary">Check Answer</button>
+                <button id="nextBtn" class="secondary" disabled>Next</button>
+                <button id="restartBtn" class="secondary">Restart</button>
+            </div>
+
+            <div id="feedback" class="feedback" aria-live="assertive"></div>
+        </section>
+
+        <footer class="footer">
+            <small>Made for quick practice — European Portuguese (pt-PT).</small>
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
